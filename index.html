@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Предложение • Босс Джунглей</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .carousel {
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+        .carousel::-webkit-scrollbar { display: none; }
+        .carousel-item { scroll-snap-align: center; }
+        .photo { object-fit: contain; background: #f3f4f6; }
+    </style>
+</head>
+<body class="bg-[#f8f5f0] text-zinc-800">
+
+    <div class="max-w-3xl mx-auto px-6 py-10">
+
+        <!-- Шапка + Легенда -->
+        <div class="text-center mb-10">
+            <div class="inline-block px-6 py-2 bg-emerald-100 text-emerald-700 text-sm font-bold rounded-full mb-4">
+                БОСС ДЖУНГЛЕЙ
+            </div>
+            <h1 class="text-5xl font-bold text-emerald-800">День рождения малыша</h1>
+            <p class="text-2xl text-amber-600 mt-2">20 августа • 16:00</p>
+        </div>
+
+        <div class="bg-white border border-emerald-200 rounded-3xl p-8 mb-10">
+            <h2 class="text-2xl font-bold text-emerald-800 mb-4 text-center">Концепция праздника</h2>
+            <p class="text-lg leading-relaxed text-zinc-700 text-center">
+                Маленький именинник — главный <span class="font-semibold">Босс Джунглей</span>. 
+                Он — король, вокруг которого собрались настоящие звери.
+            </p>
+        </div>
+
+        <!-- Тайминг -->
+        <div class="mb-12">
+            <h2 class="text-2xl font-bold mb-6 text-emerald-800">Программа праздника</h2>
+            <div class="space-y-4">
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">16:00 – 17:00</div>
+                    <div class="font-semibold">Сбор гостей, мини-ферма, фотозона</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">17:00 – 17:20</div>
+                    <div class="font-semibold">Перекус</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">17:20 – 17:50</div>
+                    <div class="font-semibold">Шоу мыльных пузырей</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">17:50 – 18:00</div>
+                    <div class="font-semibold">Игры с аниматорами</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">18:00 – 18:30</div>
+                    <div class="font-semibold">Шоу фокусника с животными</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">18:30 – 18:40</div>
+                    <div class="font-semibold">Игры с аниматорами</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">18:40 – 19:10</div>
+                    <div class="font-semibold">Шоу дрессированных кошек</div>
+                </div>
+                <div class="bg-white border border-emerald-100 rounded-2xl p-5">
+                    <div class="font-mono text-emerald-600">19:10 – 19:30</div>
+                    <div class="font-semibold">Вынос торта, поздравления и бумажная дискотека</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мини-ферма -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-emerald-800">Мини-ферма</h2>
+            <div class="bg-white border border-emerald-100 rounded-3xl overflow-hidden">
+                <div class="carousel flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-2 p-2">
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="photo_2026-03-20_16-14-59.jpg" class="photo w-full h-64 rounded-2xl" alt="Мини-ферма">
+                    </div>
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="photo_2026-07-07_14-41-37.jpg" class="photo w-full h-64 rounded-2xl" alt="Мини-ферма">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-zinc-600">8 милых животных: кролики, морские свинки, мини-пиг, мини-козочка, шиншилла, собачка, котик, мини-курочка.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Мыльные пузыри -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-emerald-800">Шоу мыльных пузырей</h2>
+            <div class="bg-white border border-emerald-100 rounded-3xl overflow-hidden">
+                <div class="carousel flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-2 p-2">
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_6741.PNG" class="photo w-full h-64 rounded-2xl" alt="Мыльные пузыри">
+                    </div>
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_4351.JPG" class="photo w-full h-64 rounded-2xl" alt="Мыльные пузыри">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-zinc-600">Красивое и волшебное шоу с огромными пузырями.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Фокусник -->
+        <div class="mb-8">
+            <h2 class="text-2xl font-bold mb-4 text-emerald-800">Шоу фокусника с животными</h2>
+            <div class="bg-white border border-emerald-100 rounded-3xl overflow-hidden">
+                <div class="carousel flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-2 p-2">
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_7605.JPG" class="photo w-full h-64 rounded-2xl" alt="Фокусник">
+                    </div>
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_7607.JPG" class="photo w-full h-64 rounded-2xl" alt="Фокусник">
+                    </div>
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_7597.JPG" class="photo w-full h-64 rounded-2xl" alt="Фокусник">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-zinc-600">Интерактивное шоу с магией и участием животных.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Кошки -->
+        <div>
+            <h2 class="text-2xl font-bold mb-4 text-emerald-800">Шоу дрессированных кошек</h2>
+            <div class="bg-white border border-emerald-100 rounded-3xl overflow-hidden">
+                <div class="carousel flex overflow-x-auto snap-x snap-mandatory scrollbar-hide gap-2 p-2">
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_0094.JPG" class="photo w-full h-64 rounded-2xl" alt="Дрессированные кошки">
+                    </div>
+                    <div class="carousel-item flex-shrink-0 w-full">
+                        <img src="IMG_0090.JPG" class="photo w-full h-64 rounded-2xl" alt="Дрессированные кошки">
+                    </div>
+                </div>
+                <div class="p-6">
+                    <p class="text-zinc-600">Милое и трогательное выступление. Кошки покажут настоящие трюки.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
